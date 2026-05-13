@@ -1,0 +1,8 @@
+{
+  "runtimeOptions": {
+    "additionalProbingPaths": [
+      "C:\\Users\\MORO TECH\\.dotnet\\store\\|arch|\\|tfm|",
+      "C:\\Users\\MORO TECH\\.nuget\\packages"
+    ]
+  }
+}
